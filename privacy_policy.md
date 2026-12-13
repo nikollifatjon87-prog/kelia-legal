@@ -1,6 +1,6 @@
 # Privacy Policy — Kelia
 
-**Last updated: August 30, 2026**
+**Last updated: December 13, 2026**
 **Developer: Kelia Apps**
 **Contact: postmaster@kelia.cloud**
 
@@ -39,6 +39,9 @@ Titles, categories, expiry dates, and photos of documents you choose to store.
 **Smart Shopping**
 Store names, loyalty card numbers, an optional photo of the card, and — only if you choose to save it — the geographic position of a store (see section 6).
 
+**Smart Scanner**
+The "House rules" you choose (for example "No palm oil"). They are stored with your family's data. See section 9.
+
 **Kelia Care** *(optional)*
 If you use Kelia Care, you may enter medication names, dosages and schedules, medical appointments, care journal notes (written or voice), emergency contacts, and care-related expenses and documents. See section 7.
 
@@ -48,7 +51,9 @@ If you use Kelia Care, you may enter medication names, dosages and schedules, me
 
 **Location** — used in three different ways, described fully in section 6.
 
-**Usage activity** — Kelia records which features are used and some of the actions you take, in order to make the App more useful. Some of these records include the text you entered — for example the name of a product you ticked off a shopping list, or the title of a task you completed. This information stays within your own family space and is never shared outside it.
+**Usage activity in your family space** — Kelia records which features are used and some of the actions you take, in order to make the App more useful. Some of these records include the text you entered — for example the name of a product you ticked off a shopping list, or the title of a task you completed. This information stays within your own family space and is never shared outside it.
+
+**Anonymous app statistics** — To understand which parts of the App are used and where people get stuck, the App sends usage statistics to **PostHog**, on servers in the European Union: the screens you open, the names of some actions (for example "list opened" or "sign-up screen shown") with values from fixed lists, the App version, the device model, the operating system and its language. These statistics use a random identifier created when the App is installed. They are not linked to your account, your name or your email, and they never contain what you enter in the App (names, messages, list items, photos, documents or barcodes). We do not record your taps or what is on your screen. PostHog may derive an approximate location (country and city) from the IP address.
 
 **Device language** — to display the App in your language.
 
@@ -58,10 +63,10 @@ If you use Kelia Care, you may enter medication names, dosages and schedules, me
 
 | Permission | Why Kelia asks for it |
 | --- | --- |
-| **Camera** | To take photos for memories, documents, chat and time capsules, and to scan the barcode of a loyalty card |
+| **Camera** | To take photos for memories, documents, chat and time capsules, to scan the barcode of a loyalty card or of a product (Smart Scanner), and — only if you choose to — to photograph a product's packaging for Open Food Facts (section 9) |
 | **Photo library** | To attach photos you already have |
-| **Microphone** | To record voice messages in family chat, in time capsules, and in the Kelia Care journal |
-| **Location — while using the App** | To show local weather, and to save the position of a store when you choose to |
+| **Microphone** | To record voice messages in family chat, in time capsules, and in the Kelia Care journal, and to dictate items with Shopping by voice (section 8) |
+| **Location — while using the App** | To show local weather when you ask for it, and to save the position of a store when you choose to |
 | **Location — in the background** | Only if you turn on "Notify me near stores". Lets Kelia notice when you are near a saved store even when the App is closed |
 | **Notifications** | To send reminders, birthday alerts, care reminders, and chat notifications |
 
@@ -85,7 +90,7 @@ Kelia uses location in three distinct ways. All are optional, and before any loc
 
 ### 6.1 Local weather
 
-When you open Kelia, it may detect which city you are in to show local weather.
+When you tap the weather card, Kelia may ask for your location to detect which city you are in and show local weather.
 
 This position is used **only at that moment**. It is not stored on our servers and is not shared with anyone. If you decline, Kelia shows the weather for a default city.
 
@@ -138,9 +143,32 @@ Your message and this context are sent to **OpenRouter**, which generates the re
 
 If you prefer not to share this information, simply do not use the AI assistant — the rest of Kelia works without it.
 
+**Other AI features.** Some features that you start yourself also use AI: reading a recipe from a photo or a web page, reading a loyalty card, recipe ideas from your pantry, family stories, Kelia Compass, and Shopping by voice. For each of them, only what that feature needs is sent to OpenRouter — for example the photo you chose, or the text you dictated.
+
+**Shopping by voice.** When you dictate items, your recording is sent to **OpenAI**, which turns it into text; the text is then sent to OpenRouter to turn it into list items. Kelia does not store the recording.
+
 ---
 
-## 9. Invitations and Referrals
+## 9. Smart Scanner and Open Food Facts
+
+The Smart Scanner shows information about packaged food from **Open Food Facts**, a free, collaborative food database run by a non-profit association based in France.
+
+**Scanning a product.** When you scan a barcode, the App requests the product's data directly from Open Food Facts, which receives the barcode and your phone's IP address. Kelia does not send the barcodes you scan to its own servers. Scanned products are kept on your phone for up to 7 days, so they don't need to be requested again. The "House rules" you choose are stored with your family's data.
+
+**Adding or completing a product (optional).** If a product is missing, or lacks the photos needed for its Nutri-Score, you can choose to photograph the packaging (the front and, if you want, the ingredients and the nutrition table) and send the photos to Open Food Facts. This happens only when you ask for it, after a notice shown the first time.
+
+- The photos and the barcode pass through Kelia's servers and reach Open Food Facts from Kelia's own account. Your name, email and account are not sent.
+- Open Food Facts also receives an anonymous code, different for each user, from which it cannot identify you. It is used only to stop people who send wrong photos.
+- Kelia does not keep the photos: they stay on your phone only for the time needed to send them.
+- To apply the limit of 5 products per day, Kelia counts how many products you send each day, not which ones. These counters are deleted after 40 days.
+- On Open Food Facts the photos become public under the free licence **Creative Commons Attribution-ShareAlike (CC BY-SA)**, and anyone can reuse them. To have a photo removed, you need to ask Open Food Facts.
+- Please do not photograph people, faces, documents or other personal information.
+
+Open Food Facts processes this data under its own privacy policy: world.openfoodfacts.org/privacy
+
+---
+
+## 10. Invitations and Referrals
 
 When you invite someone to your family, Kelia creates an invitation containing a randomly generated code. If you type in the person's email or phone number so they can be reached, that detail is stored with the invitation.
 
@@ -150,9 +178,9 @@ You can view or revoke pending invitations at any time from the Family screen.
 
 ---
 
-## 10. Where Your Data Is Stored
+## 11. Where Your Data Is Stored
 
-Your data is stored using **Supabase**, a cloud database and storage provider. All data is:
+Your data is stored using **Supabase**, a cloud database and storage provider, on servers in the European Union (Frankfurt, Germany). All data is:
 
 - Transmitted over encrypted HTTPS connections
 - Protected by database-level rules ensuring only your own family members can access it
@@ -162,21 +190,25 @@ Photos, videos, voice recordings, documents, and loyalty card images are stored 
 
 ---
 
-## 11. Third-Party Services
+## 12. Third-Party Services
 
 | Service | What it receives | Privacy policy |
 | --- | --- | --- |
-| Supabase | Account, family data, and uploaded files | supabase.com/privacy |
-| OpenRouter | Your AI messages and the family context described in section 8 | openrouter.ai/privacy |
+| Supabase | Account, family data, and uploaded files (servers in Frankfurt, Germany) | supabase.com/privacy |
+| OpenRouter | Your AI messages and the family context described in section 8, and what you send to the other AI features | openrouter.ai/privacy |
+| OpenAI | Your recording, when you use Shopping by voice | openai.com/policies/privacy-policy |
 | OpenWeatherMap | The name of your city, to return weather | openweathermap.org/privacy-policy |
+| Open Food Facts | The barcodes you scan and your IP address; the photos you choose to send (section 9) | world.openfoodfacts.org/privacy |
+| PostHog | Anonymous app statistics (section 3), on servers in the European Union | posthog.com/privacy |
+| Resend | Your email address and the content of the account emails we send you (for example to confirm your address or reset your password) | resend.com/legal/privacy-policy |
 | RevenueCat | Your subscription status. **Never your payment card details** | revenuecat.com/privacy |
-| Expo / EAS | App distribution and updates | expo.dev/privacy |
+| Expo / EAS | App distribution and updates, and delivery of push notifications | expo.dev/privacy |
 
 **We do not sell, rent, or share your personal data for marketing purposes, and Kelia contains no advertising.**
 
 ---
 
-## 12. This Website (kelia.cloud)
+## 13. This Website (kelia.cloud)
 
 This section is different from the rest of this policy: it describes our **marketing website**, kelia.cloud, not the App itself.
 
@@ -191,7 +223,7 @@ You can withdraw your consent at any time by clearing your browser's site data f
 
 ---
 
-## 13. Subscriptions and Payments
+## 14. Subscriptions and Payments
 
 Kelia offers an optional Premium subscription. Payments are handled by Apple or Google through your app store account and managed via RevenueCat.
 
@@ -199,13 +231,13 @@ We never see or store your payment card details. We receive only whether your su
 
 ---
 
-## 14. Notifications
+## 15. Notifications
 
 If you enable them, Kelia sends notifications for reminders, morning briefings, birthdays, care reminders, shopping requests from family members, and chat messages. You can disable these at any time in your device settings or within the App.
 
 ---
 
-## 15. Children
+## 16. Children
 
 Kelia is a family app and may hold information about children — name, age, birthday — entered by an adult who manages the family account.
 
@@ -213,9 +245,11 @@ We do not knowingly collect information directly from children under 13 without 
 
 ---
 
-## 16. How Long We Keep Your Data
+## 17. How Long We Keep Your Data
 
 Your data is kept for as long as your account exists. Kelia does not delete it automatically after a set period.
+
+Some data is kept for less time: products read by the Smart Scanner stay on your phone for up to 7 days, photos sent to Open Food Facts are not kept by Kelia, and the daily counters described in section 9 are deleted after 40 days.
 
 You can permanently delete your account and its data at any time from within the App:
 
@@ -227,7 +261,7 @@ If you have any question about what remains after deletion, write to us at the a
 
 ---
 
-## 17. Your Rights
+## 18. Your Rights
 
 You have the right to:
 
@@ -239,19 +273,19 @@ You have the right to:
 
 ---
 
-## 18. Security
+## 19. Security
 
 We use encrypted transmission and database-level access rules to protect your data against unauthorised access, alteration, or deletion.
 
 ---
 
-## 19. Changes to This Policy
+## 20. Changes to This Policy
 
 We may update this Privacy Policy from time to time. Significant changes will be reflected in the date at the top of this document. Continued use of the App after a change means you accept the updated policy.
 
 ---
 
-## 20. Contact
+## 21. Contact
 
 **Kelia Apps**
 Email: postmaster@kelia.cloud

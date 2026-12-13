@@ -1,6 +1,6 @@
 # Terms of Use — Kelia
 
-**Last updated: July 3, 2026**
+**Last updated: December 13, 2026**
 **Developer: Kelia Apps**
 **Contact: postmaster@kelia.cloud**
 
@@ -27,6 +27,7 @@ Kelia is a family digital assistant application that helps you manage:
 - Time Capsules — sealed photos, videos, voice messages, and notes for the future
 - Family chat between household members
 - AI-powered assistance
+- Smart Scanner — information about packaged food from Open Food Facts
 - A daily family overview ("Giornata") with automatically generated suggestions
 
 ---
@@ -81,13 +82,27 @@ You are responsible for all data you enter into the App, including budget and ex
 
 ---
 
-## 8. Data and Privacy
+## 8. Smart Scanner and Open Food Facts
+
+Product information in the Smart Scanner comes from Open Food Facts, a free, collaborative database. It may be incomplete or wrong. Always check the label on the package, especially for allergens, and do not rely on the Smart Scanner for medical or dietary decisions.
+
+If you choose to send photos of a product to Open Food Facts:
+
+- You confirm that you took the photos yourself, or that you have the right to share them
+- You agree that they are published on Open Food Facts under the Creative Commons Attribution-ShareAlike (CC BY-SA) licence, which lets anyone reuse them. Kelia sends them from its own account
+- You agree not to photograph people, faces, documents or other personal information
+
+Open Food Facts may reject or remove any photo. Kelia Apps may limit or switch off this feature, for example to stop misuse.
+
+---
+
+## 9. Data and Privacy
 
 Your use of the App is also governed by our Privacy Policy, which is incorporated into these Terms by reference. Please review our Privacy Policy at your earliest convenience.
 
 ---
 
-## 9. Availability
+## 10. Availability
 
 We strive to keep Kelia available at all times, but we do not guarantee uninterrupted service. The App may be temporarily unavailable due to:
 
@@ -98,37 +113,37 @@ We strive to keep Kelia available at all times, but we do not guarantee uninterr
 
 ---
 
-## 10. Disclaimers
+## 11. Disclaimers
 
 THE APP IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND. KELIA APPS DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
 
 ---
 
-## 11. Limitation of Liability
+## 12. Limitation of Liability
 
 TO THE MAXIMUM EXTENT PERMITTED BY LAW, KELIA APPS SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM YOUR USE OF THE APP.
 
 ---
 
-## 12. Updates
+## 13. Updates
 
 We may update the App and these Terms from time to time. Continued use of the App after updates constitutes acceptance of the revised Terms.
 
 ---
 
-## 13. Termination
+## 14. Termination
 
 We reserve the right to terminate or suspend access to the App at our discretion, without notice, for conduct that we believe violates these Terms or is harmful to other users, us, or third parties.
 
 ---
 
-## 14. Governing Law
+## 15. Governing Law
 
 These Terms are governed by the laws of Italy. Any disputes arising from these Terms shall be subject to the exclusive jurisdiction of the courts of Italy.
 
 ---
 
-## 15. Contact
+## 16. Contact
 
 For questions about these Terms, please contact:
 
